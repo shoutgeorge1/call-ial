@@ -27,7 +27,7 @@ export default function CaseEvaluationSection() {
               <select
                 id="relation"
                 name="relation"
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 focus:border-red-600 focus:outline-none focus:ring-1 focus:ring-red-600"
+                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 transition-colors focus:border-red-600 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
               >
                 <option value="">Select an option</option>
                 <option value="self">I was injured</option>
@@ -43,7 +43,7 @@ export default function CaseEvaluationSection() {
               <select
                 id="accident-type"
                 name="accidentType"
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 focus:border-red-600 focus:outline-none focus:ring-1 focus:ring-red-600"
+                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 transition-colors focus:border-red-600 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
               >
                 <option value="">Select an option</option>
                 <option value="car">Car Accident</option>
@@ -63,7 +63,7 @@ export default function CaseEvaluationSection() {
               <select
                 id="hospital"
                 name="hospital"
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 focus:border-red-600 focus:outline-none focus:ring-1 focus:ring-red-600"
+                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 transition-colors focus:border-red-600 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
               >
                 <option value="">Select</option>
                 <option value="yes">Yes</option>
@@ -77,7 +77,7 @@ export default function CaseEvaluationSection() {
               <select
                 id="when"
                 name="when"
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 focus:border-red-600 focus:outline-none focus:ring-1 focus:ring-red-600"
+                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 transition-colors focus:border-red-600 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
               >
                 <option value="">Select an option</option>
                 <option value="today">Today</option>
@@ -99,7 +99,7 @@ export default function CaseEvaluationSection() {
                   name="firstName"
                   type="text"
                   required
-                  className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 focus:border-red-600 focus:outline-none focus:ring-1 focus:ring-red-600"
+                  className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 transition-colors focus:border-red-600 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
                 />
               </div>
               <div>
@@ -111,7 +111,7 @@ export default function CaseEvaluationSection() {
                   name="lastName"
                   type="text"
                   required
-                  className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 focus:border-red-600 focus:outline-none focus:ring-1 focus:ring-red-600"
+                  className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 transition-colors focus:border-red-600 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
                 />
               </div>
             </div>
@@ -124,7 +124,7 @@ export default function CaseEvaluationSection() {
                 name="email"
                 type="email"
                 required
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 focus:border-red-600 focus:outline-none focus:ring-1 focus:ring-red-600"
+                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 transition-colors focus:border-red-600 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
               />
             </div>
             <div>
@@ -136,7 +136,7 @@ export default function CaseEvaluationSection() {
                 name="phone"
                 type="tel"
                 required
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 focus:border-red-600 focus:outline-none focus:ring-1 focus:ring-red-600"
+                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 transition-colors focus:border-red-600 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
               />
             </div>
             <p className="text-xs text-slate-500">
@@ -144,7 +144,7 @@ export default function CaseEvaluationSection() {
             </p>
             <button
               type="submit"
-              className="w-full min-h-tap rounded-lg bg-red-700 px-6 py-4 text-lg font-semibold text-white hover:bg-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
+              className="w-full min-h-tap rounded-lg bg-red-700 px-6 py-4 text-lg font-bold text-white shadow-lg shadow-red-900/30 transition-all hover:bg-red-800 hover:shadow-xl hover:shadow-red-900/40 active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
             >
               Get My Free Review
             </button>

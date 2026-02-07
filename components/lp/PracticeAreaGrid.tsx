@@ -35,8 +35,8 @@ export default function PracticeAreaGrid() {
               key={id}
               className="flex flex-col items-center rounded-lg border border-slate-200 bg-slate-50/50 p-6 text-center hover:border-red-200 hover:bg-red-50/30 transition-colors"
             >
-              <span className="flex h-14 w-14 items-center justify-center rounded-full bg-red-100 text-red-700" aria-hidden>
-                <Icon className="w-8 h-8" />
+              <span className="flex h-16 w-16 items-center justify-center rounded-full bg-red-200 text-red-800" aria-hidden>
+                <Icon className="w-9 h-9" />
               </span>
               <p className="mt-3 font-semibold text-slate-900">{label}</p>
             </div>
@@ -45,7 +45,7 @@ export default function PracticeAreaGrid() {
         <div className="mt-8 text-center">
           <Link
             href={`tel:${PHONE}`}
-            className="inline-flex min-h-tap min-w-tap items-center justify-center gap-2 rounded-lg bg-red-700 px-6 py-4 text-lg font-semibold text-white hover:bg-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
+            className="inline-flex min-h-tap min-w-tap items-center justify-center gap-2 rounded-lg bg-red-700 px-6 py-4 text-lg font-semibold text-white shadow-lg shadow-red-900/30 transition-all hover:bg-red-600 hover:shadow-xl hover:shadow-red-900/40 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
           >
             <PhoneIcon className="w-5 h-5" />
             Get Legal Help Now

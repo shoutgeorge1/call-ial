@@ -15,16 +15,16 @@ export default function SettlementSection() {
           {SETTLEMENTS.map(({ amount, type }) => (
             <article
               key={type}
-              className="rounded-lg border border-slate-200 bg-white p-6 text-center shadow-sm"
+              className="rounded-lg border border-slate-200 bg-white p-6 text-center shadow-md shadow-slate-200/50"
             >
               <p className="text-sm font-medium uppercase tracking-wide text-slate-500">
                 Settlement
               </p>
-              <p className="mt-2 text-2xl font-bold text-red-700 sm:text-3xl">
+              <p className="mt-3 text-2xl font-extrabold text-red-700 sm:text-3xl tracking-tight">
                 {amount}
               </p>
-              <p className="mt-1 text-slate-700">{type}</p>
-              <p className="mt-3 text-xs text-slate-500">
+              <p className="mt-2 text-slate-700">{type}</p>
+              <p className="mt-4 text-xs text-slate-500">
                 Results depend on the facts of each case.
               </p>
             </article>

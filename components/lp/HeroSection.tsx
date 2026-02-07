@@ -21,30 +21,30 @@ export default function HeroSection() {
           <div>
             <h1
               id="hero-heading"
-              className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl md:leading-tight"
+              className="text-3xl font-bold tracking-tight leading-[1.15] sm:text-4xl sm:leading-[1.2] md:text-5xl md:leading-[1.15]"
             >
               Los Angeles Car Accident Lawyer — Free Consultation
             </h1>
-            <p className="mt-4 text-lg text-slate-300 sm:text-xl">
+            <p className="mt-6 text-lg text-slate-300 sm:text-xl sm:mt-7">
               Speak with a Los Angeles car accident attorney and injury lawyer for
               a free consultation after your crash.
             </p>
-            <div className="mt-6 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap gap-3 sm:mt-9">
               <Link
                 href={`tel:${PHONE}`}
-                className="inline-flex min-h-tap min-w-tap items-center justify-center gap-2 rounded-lg bg-red-700 px-6 py-4 text-lg font-semibold text-white hover:bg-red-800 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 focus:ring-offset-slate-900"
+                className="inline-flex min-h-tap min-w-tap items-center justify-center gap-2 rounded-lg bg-red-700 px-6 py-4 text-lg font-semibold text-white shadow-lg shadow-red-900/30 transition-all hover:bg-red-600 hover:shadow-xl hover:shadow-red-900/40 active:scale-[0.98] active:shadow-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 focus:ring-offset-slate-900"
               >
                 <PhoneIcon className="w-5 h-5" />
                 Talk to a Lawyer Now
               </Link>
               <a
                 href="#case-evaluation"
-                className="inline-flex min-h-tap min-w-tap items-center justify-center rounded-lg border-2 border-white px-6 py-4 text-lg font-semibold text-white hover:bg-white hover:text-slate-900 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-slate-900"
+                className="inline-flex min-h-tap min-w-tap items-center justify-center rounded-lg border-2 border-white px-6 py-4 text-lg font-semibold text-white transition-all hover:bg-white hover:text-slate-900 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-slate-900"
               >
                 Check My Case
               </a>
             </div>
-            <p className="mt-4 text-sm text-slate-400">
+            <p className="mt-5 text-sm text-slate-400">
               Serving: Los Angeles County and nearby areas
             </p>
             <ul className="mt-6 space-y-3" role="list">
@@ -59,8 +59,8 @@ export default function HeroSection() {
             </ul>
           </div>
           <div className="flex flex-col items-center justify-center gap-4">
-            <div className="relative w-full max-w-sm aspect-[4/3] rounded-lg bg-slate-800 flex items-center justify-center overflow-hidden">
-              <div className="text-slate-600 text-sm text-center px-4">
+            <div className="relative w-full max-w-sm aspect-[4/3] rounded-lg bg-slate-800 flex items-center justify-center overflow-hidden before:absolute before:inset-0 before:content-[''] before:bg-gradient-to-t before:from-slate-900/60 before:via-transparent before:to-transparent before:pointer-events-none">
+              <div className="relative z-0 text-slate-600 text-sm text-center px-4">
                 Attorney / hero placeholder
               </div>
             </div>
