@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ial-dark: #0f172a;
+  --color-ial-accent: #b91c1c;
+  --color-ial-accent-hover: #991b1b;
+  --color-ial-light: #f8fafc;
+  --color-ial-muted: #64748b;
+  --spacing-rhythm: 24px;
+  --spacing-rhythm-lg: 32px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--color-ial-dark);
+  background: #fff;
+}
+
+/* 24px / 32px rhythm */
+.section-padding {
+  padding-block: var(--spacing-rhythm);
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-block: var(--spacing-rhythm-lg);
+  }
+}
